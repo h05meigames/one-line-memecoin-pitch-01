@@ -1,8 +1,8 @@
 # One-Line Memecoin Pitch
 
-[![make.fun bounty](https://make.fun/badge/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
-[![make.fun rank](https://make.fun/badge/rank/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
-[![make.fun reward](https://make.fun/badge/reward/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![make.fun · u-ninetynine99-n-one-line-memecoin-pitch-49a12b45](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/h05meigames/one-line-memecoin-pitch-01/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/h05meigames/one-line-memecoin-pitch-01/reward.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
 
 Entry for the [make.fun bounty "One-Line Memecoin Pitch"](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45).
 
